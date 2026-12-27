@@ -91,45 +91,6 @@
       "image": null,
       "video": null
     },
-    "8bda038d4449a39010d41dba3615531f2d2357b5": {
-      "url": "https://www.alta.ru/laws_news/129067/",
-      "title": "Ставки вывозных пошлин на нефть и нефтепродукты с 1 июля 2026 г.",
-      "title_key": "963b9d4cc1ef059edbf64bdf4daa2a435835b75b",
-      "date": "2026-06-30",
-      "summary": "С 1 июля нефть и почти все нефтепродукты уходят за рубеж с нулевой вывозной пошлиной. Ставки отличаются даже внутри категорий нефтепродуктов — важно точно задекларировать товар.",
-      "topic": "Пошлины",
-      "source": "alta.ru",
-      "first_seen": "2026-06-30T12:00:00+00:00",
-      "summarized": true,
-      "image": "assets/news/2026-06-30-oil-duty.png",
-      "video": null
-    },
-    "6b546323146c108d33926a60d6c7f9611bf3186a": {
-      "url": "https://www.alta.ru/laws_news/129071/",
-      "title": "До конца года продлено действие запрета на вывоз серы",
-      "title_key": "c49662c860110cfb72b43802ff2e810555a5e377",
-      "date": "2026-06-30",
-      "summary": "Постановлением Правительства РФ с 1 июля по 31 декабря установлен временный запрет на вывоз жидкой, гранулированной и комовой серы. Исключения — страны ЕАЭС, гуманитарная помощь, международный транзит.",
-      "topic": "Экспорт",
-      "source": "alta.ru",
-      "first_seen": "2026-06-30T12:00:00+00:00",
-      "summarized": true,
-      "image": "assets/news/2026-06-30-sulfur-export.png",
-      "video": null
-    },
-    "121408efef9d74559bf4739c79b37a4ec9e0ec7e": {
-      "url": "https://www.alta.ru/laws_news/129128/",
-      "title": "Продлено действие льготы по уплате ввозной пошлины на пассажирские самолёты",
-      "title_key": "ee3001a57039a71a3bdc96f35a1074c82e0918ef",
-      "date": "2026-06-30",
-      "summary": "Совет ЕЭК продлил освобождение от ввозной таможенной пошлины на гражданские пассажирские самолёты до 31 декабря 2036 года — на 5 лет дольше прежнего срока.",
-      "topic": "Пошлины",
-      "source": "alta.ru",
-      "first_seen": "2026-06-30T12:00:00+00:00",
-      "summarized": true,
-      "image": "assets/news/2026-06-30-aircraft-duty.png",
-      "video": null
-    },
     "dd6378dae687dcceeaf1f794bfc6268832df4560": {
       "url": "https://vedofon.ru/vjed/vneshnjaja-torgovlja/soglashenie-o-svobodnoj-torgovle-mezhdu-eajes-i-oaje-vstupilo-v-silu/",
       "title": "Соглашение о свободной торговле между ЕАЭС и ОАЭ вступило в силу",
